@@ -1,0 +1,88 @@
+{
+  "profiles": [
+    {
+      "id": "mtn_fb",
+      "name": "MTN Facebook Free",
+      "carrier": "MTN",
+      "method": "HTTP_INJECT",
+      "payload": {
+        "host_header": "web.facebook.com",
+        "custom_headers": {
+          "X-Online-Host": "[server]:[port]",
+          "Connection": "Keep-Alive"
+        }
+      },
+      "port": 443,
+      "active": true
+    },
+    {
+      "id": "vodacom_wa",
+      "name": "Vodacom WhatsApp",
+      "carrier": "Vodacom",
+      "method": "HTTP_INJECT",
+      "payload": {
+        "host_header": "www.whatsapp.com",
+        "custom_headers": {
+          "X-Online-Host": "[server]:[port]",
+          "Connection": "Keep-Alive"
+        }
+      },
+      "port": 443,
+      "active": true
+    },
+    {
+      "id": "airtel_social",
+      "name": "Airtel Social",
+      "carrier": "Airtel",
+      "method": "HTTP_INJECT",
+      "payload": {
+        "host_header": "web.whatsapp.com",
+        "custom_headers": {
+          "X-Online-Host": "[server]:[port]",
+          "X-Forward-Host": "[server]",
+          "Connection": "Keep-Alive"
+        }
+      },
+      "port": 443,
+      "active": true
+    },
+    {
+      "id": "telkom_fb",
+      "name": "Telkom Facebook",
+      "carrier": "Telkom",
+      "method": "HTTP_INJECT",
+      "payload": {
+        "host_header": "m.facebook.com",
+        "custom_headers": {
+          "X-Online-Host": "[server]:[port]",
+          "Connection": "Upgrade"
+        }
+      },
+      "port": 8080,
+      "active": true
+    },
+    {
+      "id": "generic_https",
+      "name": "Generic HTTPS",
+      "carrier": "Universal",
+      "method": "DIRECT_SSL",
+      "payload": {
+        "sni": "[server]"
+      },
+      "port": 443,
+      "active": true
+    },
+    {
+      "id": "generic_http",
+      "name": "Generic HTTP",
+      "carrier": "Universal",
+      "method": "HTTP_PROXY",
+      "payload": {
+        "host_header": "[server]"
+      },
+      "port": 8080,
+      "active": true
+    }
+  ],
+  "default": "generic_https"
+}

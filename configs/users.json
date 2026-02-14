@@ -1,0 +1,19 @@
+{
+  "users": {
+    "user1": {
+      "password": "9b8769a4a742959a2d0298c36fb70623f2dfacda8436237df08d8dfd5b37374c",
+      "active": true,
+      "created": "2026-02-14 17:36:10.674118",
+      "data_limit_mb": 0,
+      "expiry": null
+    },
+    "admin": {
+      "password": "becf77f3ec82a43422b7712134d1860e3205c6ce778b08417a7389b43f2b4661",
+      "active": true,
+      "created": "2026-02-14 17:36:10.674202",
+      "data_limit_mb": 0,
+      "expiry": null,
+      "is_admin": true
+    }
+  }
+}
